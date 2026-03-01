@@ -1,0 +1,11 @@
+--- a/package.json
++++ b/package.json
+@@ -53,7 +53,7 @@
+   },
+   "peerDependencies": {
+     "next": ">=10.0.0",
+-    "react": "^16.8 || ^17 || ^18"
++    "react": "^16.8 || ^17 || ^18 || ^19"
+   },
+   "peerDependenciesMeta": {
+     "next": {
